@@ -1,0 +1,82 @@
+{
+  "configVersion": 1,
+  "timestamp": 1778088907707,
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/favicon.ico",
+        "/index.html",
+        "/main-CVARIBGQ.js",
+        "/manifest.webmanifest",
+        "/polyfills-5CFQRCPP.js",
+        "/styles-LZQIRJG7.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/pwa-192x192.png",
+        "/pwa-512x512.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "photoflix-unsplash-images",
+      "patterns": [
+        "https:\\/\\/images\\.unsplash\\.com\\/.*"
+      ],
+      "strategy": "performance",
+      "maxSize": 160,
+      "maxAge": 2592000000,
+      "timeoutMs": 3000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/favicon.ico": "9fc7a0c84f6d71beec286affa5809a438b96ab12",
+    "/index.html": "1ca0099d8b7cd730232e9d53aba2fe898f3c2374",
+    "/main-CVARIBGQ.js": "8e6be59de1d1998b8fee9a15141624276f424b88",
+    "/manifest.webmanifest": "20c5b0558659f09ad28a38e061a063f7aa042237",
+    "/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
+    "/pwa-192x192.png": "c0ca62fa0456737187bc6509a367a481d9ff0125",
+    "/pwa-512x512.png": "db493bad7d4959e2dedaf4169d4f7db57fe25c3e",
+    "/styles-LZQIRJG7.css": "f7df5513abb482ad0270a091f02e018b63d15b5b"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
